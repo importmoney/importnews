@@ -576,5 +576,39 @@
       "creditName": "leonardo mendes",
       "creditProfileUrl": "https://unsplash.com/@hseq_advisor_leonardo?utm_source=import_news&utm_medium=referral"
     }
+  },
+  {
+    "slug": "ibovespa-6-queda-seguida-167-mil-pontos-dolar-r-572-08-12",
+    "title": "Ibovespa fecha em queda de 0,68% e soma seis perdas seguidas; dólar vai a R$ 5,72",
+    "excerpt": "O índice encerrou a terça-feira aos 167.726 pontos, pressionado pelo novo pacote fiscal, enquanto o dólar à vista recuou 0,58% e fechou em R$ 5,7246 antes da Super Quarta.",
+    "paragraphs": [
+      "A bolsa brasileira terminou o pregão de terça-feira (8) com recuo de 0,68%, aos 167.726,17 pontos, completando a sexta sessão consecutiva no vermelho. A reação ao pacote fiscal apresentado pelo governo segue dominando as decisões dos investidores, que reduziram exposição a ativos de risco antes de dois eventos importantes na quarta-feira.",
+      "No câmbio, o dólar à vista cedeu 0,58% e foi cotado a R$ 5,7246, mesmo patamar elevado dos últimos dias. O mercado aguarda a votação do ajuste fiscal e as decisões de juros do Copom, no Brasil, e do Federal Reserve, nos Estados Unidos, que podem redefinir o rumo dos preços nas próximas semanas."
+    ],
+    "sourceLabel": "Money Times",
+    "sourceUrl": "https://moneytimes.com.br/ibovespa-fecha-em-queda-de-068-e-completa-6o-pregao-negativo-com-novo-pacote-fiscal-davs",
+    "image": {
+      "url": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8MXx8c3RvY2slMjBtYXJrZXQlMjBjaGFydHxlbnwwfDB8fHwxNzk2ODI4OTU5fDI&ixlib=rb-4.1.0&q=80&w=1080",
+      "creditName": "Maxim Hopman",
+      "creditProfileUrl": "https://unsplash.com/@nampoh?utm_source=import_news&utm_medium=referral"
+    },
+    "date": "2026-12-09T15:10:05.100Z"
+  },
+  {
+    "slug": "super-quarta-copom-deve-manter-selic-13-75-fed-ajuste-fiscal",
+    "title": "Super Quarta: mercado espera Selic mantida em 13,75% e acompanha Fed e ajuste fiscal",
+    "excerpt": "Copom e Federal Reserve divulgam decisões de juros no mesmo dia, e as apostas na B3 apontam para manutenção da Selic em 13,75%, enquanto o Congresso avalia o ajuste fiscal.",
+    "paragraphs": [
+      "A quarta-feira (9) reúne no mesmo dia as decisões de juros do Banco Central brasileiro e do Federal Reserve. Para o Copom, que encerra a última reunião do ano, a expectativa predominante é de manutenção da Selic em 13,75%, interrompendo o ciclo de cortes que havia começado em março. As opções de Copom negociadas na B3 chegaram a precificar cerca de 95% de chance de que a taxa não seja alterada.",
+      "O foco dos investidores não está apenas no número, mas no tom do comunicado, que pode indicar como o BC enxerga a inflação esperada para 2027 e o efeito do pacote fiscal. Na abertura do dia, o Ibovespa oscilava perto dos 167 mil pontos, tentando interromper a sequência de baixas, e o dólar operava em torno de R$ 5,68."
+    ],
+    "sourceLabel": "Exame",
+    "sourceUrl": "https://exame.com/invest/mercados/ibovespa-hoje-09-12-2026/",
+    "image": {
+      "url": "https://images.unsplash.com/photo-1589395706442-2fb4c9e65489?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8NHx8Y2VudHJhbCUyMGJhbmt8ZW58MHwwfHx8MTc5NjgyODk1OXwy&ixlib=rb-4.1.0&q=80&w=1080",
+      "creditName": "bruno neurath-wilson",
+      "creditProfileUrl": "https://unsplash.com/@brunonw?utm_source=import_news&utm_medium=referral"
+    },
+    "date": "2026-12-09T15:10:05.101Z"
   }
 ]
