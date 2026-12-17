@@ -1,56 +1,5 @@
 [
   {
-    "slug": "ibovespa-cai-208-trabuco-sem-medidas-dolar-r-559-01-12",
-    "title": "Ibovespa recua 2,08% com discurso de Trabuco sem medidas concretas; dólar vai a R$ 5,59",
-    "excerpt": "O Ibovespa encerrou a terça-feira em 174,6 mil pontos, com bancos pressionados e frustração do mercado com a primeira fala pública do indicado à Fazenda, sem anúncios de ajuste.",
-    "paragraphs": [
-      "A bolsa brasileira fechou o primeiro pregão de dezembro em queda de 2,08%, aos 174.631 pontos, interrompendo parte da forte alta de novembro, quando o índice acumulou ganho de 6,2%. Das 76 ações da carteira, apenas quatro subiram. Os papéis do setor financeiro lideraram as perdas, com BTG, Itaú e Bradesco recuando mais de 3%.",
-      "O gatilho foi a estreia de Luiz Carlos Trabuco como futuro ministro da Fazenda, em evento da Febraban. Ele prometeu dar continuidade ao trabalho da equipe atual, cumprir metas fiscais e estabilizar a dívida, mas não apresentou medidas nem prazos, o que desagradou analistas. O dólar subiu 0,33%, a R$ 5,587, e os juros futuros também avançaram, com o DI para janeiro de 2029 em 13,6%."
-    ],
-    "image": {
-      "url": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080",
-      "creditName": "Maxim Hopman",
-      "creditProfileUrl": "https://unsplash.com/@nampoh?utm_source=import_news&utm_medium=referral"
-    },
-    "sourceLabel": "Exame",
-    "sourceUrl": "https://exame.com/invest/mercados/ibovespa-hoje-01-12-2026/",
-    "date": "2026-12-02T21:00:49.300Z"
-  },
-  {
-    "slug": "petroleo-brent-sobe-48-us-95-tensao-ormuz-petrobras-estavel",
-    "title": "Petróleo Brent sobe 4,8% a US$ 94,79 com tensão no Oriente Médio; Petrobras fica estável",
-    "excerpt": "Após queda de cerca de 20% em novembro, o petróleo disparou com navios atingidos por minas em Ormuz, mas a Petrobras PN praticamente não saiu do lugar na B3.",
-    "paragraphs": [
-      "O barril do Brent para fevereiro fechou a US$ 94,79, alta de 4,81%, enquanto o WTI para janeiro chegou a US$ 86,41, avanço de 4,87%. O movimento ocorre depois de uma queda próxima de 20% ao longo de novembro e é associado a notícias de três petroleiros atingidos por minas no Estreito de Ormuz e a ataques a estruturas sauditas.",
-      "Mesmo com o salto da commodity, a reação na bolsa brasileira foi tímida: a Petrobras ON subiu 0,43% e a PN oscilou -0,10%. As petroleiras menores se saíram melhor, com Prio avançando 1,49% e Brava 1,15%. A Vale, por sua vez, perdeu 0,89%. O cenário externo foi positivo, com Nasdaq em alta de 1,31% e S&P 500 em 0,81%."
-    ],
-    "image": {
-      "url": "https://images.unsplash.com/photo-1720761735305-025bd44521b2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080",
-      "creditName": "Giorgos Barazoglou",
-      "creditProfileUrl": "https://unsplash.com/@giorgosbara?utm_source=import_news&utm_medium=referral"
-    },
-    "sourceLabel": "Exame",
-    "sourceUrl": "https://exame.com/invest/mercados/ibovespa-hoje-01-12-2026/",
-    "date": "2026-12-02T21:00:50.300Z"
-  },
-  {
-    "slug": "banco-do-brasil-lidera-altas-localiza-despenca-94-01-12",
-    "title": "Banco do Brasil lidera altas do Ibovespa; Localiza despenca 9,4% com preço de carros usados",
-    "excerpt": "Em dia de queda geral da bolsa, BBAS3 subiu 2,8% com especulação sobre a sucessão no comando, enquanto a Localiza liderou as perdas após dados da Fipe sobre veículos usados.",
-    "paragraphs": [
-      "O Banco do Brasil (BBAS3) subiu 2,82% e foi a maior alta do Ibovespa, em meio a especulações sobre quem sucederá Tarciana Medeiros na presidência. O Santander Brasil também fechou no azul, com +0,73%, ao contrário dos grandes bancos privados, que recuaram forte. Entre as demais altas apareceram C&A (+6,11%) e Azzas (+5,90%).",
-      "Na outra ponta, a Localiza (RENT3) caiu 9,38%, após dados da Fipe indicarem desvalorização mais intensa de carros usados, o que afeta o valor de revenda da frota. Vivara (-7,20%) e Natura (-6,57%) completaram as maiores quedas do dia. O volume financeiro somou R$ 31,2 bilhões, e 67 das 76 ações do índice fecharam em baixa."
-    ],
-    "image": {
-      "url": "https://images.unsplash.com/photo-1560179707-f14e90ef3623?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080",
-      "creditName": "Abbe Sublett",
-      "creditProfileUrl": "https://unsplash.com/@abbe_sublett?utm_source=import_news&utm_medium=referral"
-    },
-    "sourceLabel": "Exame",
-    "sourceUrl": "https://exame.com/invest/mercados/ibovespa-hoje-01-12-2026/",
-    "date": "2026-12-02T21:00:51.300Z"
-  },
-  {
     "slug": "pib-recua-04-terceiro-trimestre-primeira-queda-desde-2021",
     "title": "PIB recua 0,4% no terceiro trimestre e marca a primeira queda desde 2021",
     "excerpt": "A economia brasileira encolheu 0,4% entre julho e setembro, resultado pior que o esperado pelo mercado, com serviços em retração e consumo das famílias em leve queda, num cenário de juros altos.",
@@ -423,5 +372,39 @@
       "creditProfileUrl": "https://unsplash.com/@etiennemartin?utm_source=import_news&utm_medium=referral"
     },
     "date": "2026-12-16T14:14:08.176Z"
+  },
+  {
+    "slug": "ibovespa-cai-066-ata-copom-menor-nivel-desde-janeiro-15-12",
+    "title": "Ata do Copom pesa e Ibovespa cai 0,66% para 162,4 mil pontos, o menor fechamento desde janeiro",
+    "excerpt": "Quarta queda seguida leva o índice ao pior nível de fechamento desde meados de janeiro, com a ata reforçando o tom duro do Banco Central e afastando apostas de corte da Selic no começo de 2027.",
+    "paragraphs": [
+      "O Ibovespa encerrou a terça-feira (15) em baixa de 0,66%, aos 162.465 pontos, emendando o quarto pregão negativo e registrando o menor fechamento desde 13 de janeiro. Desde o fim de novembro o índice já perdeu cerca de 16 mil pontos, queda próxima de 9%, e o ganho acumulado em 2026 encolheu para menos de 1%. O dólar à vista ficou perto de R$ 5,77.",
+      "A pressão veio principalmente da ata do Copom, que descreveu uma atividade mais fraca, mas manteve o tom restritivo com a Selic em 13,75%. Para analistas, isso reduz a chance de cortes já no início de 2027. Lá fora, o Dow Jones recuou 1,62% e o S&P 500 perdeu 1,30%. Entre as ações, CSN caiu quase 6%, enquanto Magazine Luiza subiu cerca de 3,9%, após revisão de preço-alvo por um banco de investimento."
+    ],
+    "sourceLabel": "brapi (síntese de notícias)",
+    "sourceUrl": "https://brapi.dev/news/juros-altos-e-china-fraca-derrubam-ibovespa-que-fecha-aos-162-465-02f3e60a",
+    "date": "2026-12-17T14:05:43.000Z",
+    "image": {
+      "url": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8MXx8c3RvY2slMjBtYXJrZXQlMjBjaGFydHxlbnwwfDB8fHwxNzk3NTE2MzIyfDI&ixlib=rb-4.1.0&q=80&w=1080",
+      "creditName": "Maxim Hopman",
+      "creditProfileUrl": "https://unsplash.com/@nampoh?utm_source=import_news&utm_medium=referral"
+    }
+  },
+  {
+    "slug": "brasileiros-compram-bitcoin-na-queda-mercado-bitcoin-dezembro",
+    "title": "Brasileiros compram bitcoin na queda e vão na contramão do varejo, aponta corretora",
+    "excerpt": "Dados do Mercado Bitcoin mostram cerca de seis compradores para cada vendedor após o tombo de mais de 30% entre 3 e 5 de dezembro, com menos de 1% dos clientes realizando vendas.",
+    "paragraphs": [
+      "Segundo levantamento da plataforma Mercado Bitcoin, o investidor brasileiro aproveitou a forte desvalorização da criptomoeda para comprar. Na semana de 3 a 8 de dezembro, a média diária de compradores subiu 124% frente a outubro, enquanto a de vendedores recuou 26%, e as compras responderam por 66% do volume negociado. Menos de 1% dos clientes com bitcoin vendeu no período.",
+      "A queda de mais de 30% entre 3 e 5 de dezembro levou o bitcoin perto de US$ 41 mil, e em 15/12 ele rondava US$ 44,7 mil, recuo de cerca de 49% no ano. Uma parcela maior de compradores eram pessoas inativas há mais de três meses, e a maioria aportou entre R$ 100 e R$ 10 mil. Vale lembrar que o dado vem de uma única corretora e não representa todo o mercado; a volatilidade segue elevada."
+    ],
+    "sourceLabel": "Times Brasil (CNBC)",
+    "sourceUrl": "https://timesbrasil.com.br/cripto-brasil/bitcoin-brasileiros-contramao-compram-mais-queda/",
+    "date": "2026-12-17T14:05:44.000Z",
+    "image": {
+      "url": "https://images.unsplash.com/photo-1605792657660-596af9009e82?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8M3x8Y3J5cHRvY3VycmVuY3klMjBiaXRjb2lufGVufDB8MHx8fDE3OTc1MTYzMjJ8Mg&ixlib=rb-4.1.0&q=80&w=1080",
+      "creditName": "Pierre Borthiry - Peiobty",
+      "creditProfileUrl": "https://unsplash.com/@peiobty?utm_source=import_news&utm_medium=referral"
+    }
   }
 ]
